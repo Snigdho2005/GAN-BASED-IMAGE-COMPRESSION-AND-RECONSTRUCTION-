@@ -69,3 +69,17 @@ By utilizing **YOLOv8-Seg** segmentation and an efficient **2D Bin-Packing (Obje
               │ Reconstruction & GAN   │
               │   Neural Refinement    │
               └────────────────────────┘
+```
+
+## 📓 Notebooks & Benchmarks
+
+| Notebook | Experiment |
+| --- | --- |
+| [Kodak YOLOv8 Object Stacking](Kodak_YOLOv8_ObjectStacking_3.ipynb) | Original Kodak workflow |
+| [NYU Train/Test](nyu_dataset_YOLOv8_ObjectStacking_4_Train_Test.ipynb) | Original NYU training and evaluation |
+| [Comparison Table](comparison_table__YOLOv8_ObjectStacking_9.ipynb) | Original comparison workflow |
+| [YOLOv8 + GAN ablation experiments](yolov8-gan-4.ipynb) | Revised experiments for manuscript Section 3.4 |
+
+Run the revised notebook from the top in a Python Jupyter environment with network access for dependencies, model weights, and datasets. A CUDA GPU is recommended for training. Section 10 runs the component ablation on the first 10 Kodak images. Section 10b runs the three-fold Kodak cross-validation and compares it with NYU-trained refinement. Section 10c sweeps loss weights and residual scale.
+
+**Codec benchmark caveat.** The HEVC-SCC benchmark can fall back to HEVC-Main (x265) while retaining the HEVC-SCC label. Treat that row as unverified for HEVC-SCC, including any cached results. Saved cell outputs were cleared from this notebook.
